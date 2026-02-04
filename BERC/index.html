@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Loading...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    video {
+      max-width: 80%;
+      max-height: 80%;
+    }
+  </style>
+
+  <script>
+    setTimeout(() => {
+      window.location.href = "https://sites.google.com/view/berc-uecal/home";
+    }, 5000);
+  </script>
+</head>
+
+<body>
+  <video autoplay muted playsinline>
+    <source src="BERC_ANIMATION.mp4" type="video/mp4" />
+  </video>
+</body>
+</html>
